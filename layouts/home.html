@@ -45,6 +45,26 @@
     </ul>
   </section>
 
+  <section aria-labelledby="certifications">
+    <h2 id="certifications">Certifications</h2>
+    <ul class="certs">
+      {{ range hugo.Data.certifications }}
+      <li>
+        {{ $badge := "" }}
+        {{ with resources.Get .badge }}
+          {{ with .Resize "176x webp q85" }}
+            {{ $badge = . }}
+          {{ end }}
+        {{ end }}
+        {{ if .url }}<a href="{{ .url }}" rel="noopener">{{ end }}
+          {{ with $badge }}<img src="{{ .RelPermalink }}" width="88" height="88" alt="" loading="lazy">{{ end }}
+          <span>{{ .name }}</span>
+        {{ if .url }}</a>{{ end }}
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+
   <footer class="footer">
     <p>&copy; {{ now.Year }} {{ site.Params.author }}</p>
   </footer>

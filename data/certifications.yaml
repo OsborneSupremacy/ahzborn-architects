@@ -1,0 +1,9 @@
+# AWS certifications, highest level first.
+# badge is a file in assets/images; it is resized at build time.
+# Add an optional url (for example a Credly badge link) to make the badge clickable.
+- name: AWS Certified Solutions Architect – Associate
+  badge: images/certifications/aws-solutions-architect-associate.png
+- name: AWS Certified Developer – Associate
+  badge: images/certifications/aws-developer-associate.png
+- name: AWS Certified Cloud Practitioner
+  badge: images/certifications/aws-cloud-practitioner.png
