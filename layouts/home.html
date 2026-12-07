@@ -1,0 +1,52 @@
+{{ define "main" }}
+<main class="page">
+  <header class="intro">
+    <img class="mark" src="{{ relURL "favicon.svg" }}" alt="" width="56" height="56">
+    <h1>{{ site.Title }}</h1>
+    <p class="tagline">{{ site.Params.tagline }}</p>
+    <p class="bio">
+      I'm {{ site.Params.author }}, a software architect who builds on AWS. I talk and make
+      videos about the decisions behind real systems: migrating databases, releasing
+      serverless APIs without downtime, and keeping cloud platforms simple enough to run.
+    </p>
+  </header>
+
+  <section aria-labelledby="find-me">
+    <h2 id="find-me">Find me</h2>
+    <ul class="links">
+      {{ range hugo.Data.links }}
+      <li>
+        <a href="{{ .url }}" rel="me noopener">
+          <span class="link-name">{{ .name }}</span>
+          <span class="link-detail">{{ .detail }}</span>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+
+  <section aria-labelledby="talks">
+    <h2 id="talks">Talks</h2>
+    <ul class="talks">
+      {{ range hugo.Data.talks }}
+      <li>
+        <a href="{{ .url }}" rel="noopener">
+          {{ with resources.Get .thumbnail }}
+            {{ with .Fill "640x360 Center webp q80" }}
+            <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" loading="lazy">
+            {{ end }}
+          {{ end }}
+          <span class="talk-meta">{{ .event }} &middot; {{ .year }}</span>
+          <span class="talk-title">{{ .title }}</span>
+        </a>
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; {{ now.Year }} {{ site.Params.author }}</p>
+  </footer>
+</main>
+{{ end }}

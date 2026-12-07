@@ -1,0 +1,12 @@
+# Conference talks, newest first.
+# thumbnail is a file in assets/images; it is cropped to 16:9 and resized at build time.
+- title: "Deploy Green, Verify, Promote: Blue/Green Releases with API Gateway & Lambda"
+  event: AWS Community Day Midwest
+  year: 2026
+  url: https://www.youtube.com/watch?v=GegInqiuccY
+  thumbnail: images/talk-GegInqiuccY.jpg
+- title: "From SQL Server to Aurora PostgreSQL: A Migration Story"
+  event: AWS Community Day Midwest
+  year: 2025
+  url: https://www.youtube.com/watch?v=q-xvJxbR5gk
+  thumbnail: images/talk-q-xvJxbR5gk.jpg

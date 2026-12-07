@@ -1,0 +1,10 @@
+baseURL = "https://ahzborn.com/"
+locale = "en-US"
+title = "Ahzborn Architects"
+
+disableKinds = ["taxonomy", "term", "section", "page", "RSS", "sitemap"]
+
+[params]
+  author = "Ben Osborne"
+  tagline = "Practical software architecture on AWS."
+  description = "Ben Osborne writes, speaks and makes videos about software architecture on AWS: migrations, serverless and shipping changes safely."

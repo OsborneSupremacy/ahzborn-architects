@@ -1,0 +1,13 @@
+# Profile links shown on the home page, in order.
+- name: YouTube
+  detail: "@Ahzborn"
+  url: https://www.youtube.com/@Ahzborn
+- name: GitHub
+  detail: OsborneSupremacy
+  url: https://github.com/OsborneSupremacy
+- name: LinkedIn
+  detail: benosborne
+  url: https://www.linkedin.com/in/benosborne/
+- name: Sessionize
+  detail: Speaker profile
+  url: https://sessionize.com/benosborne
