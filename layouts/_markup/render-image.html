@@ -1,0 +1,25 @@
+{{- /*
+  Images in a post's folder are resized to WebP and link to a larger version.
+  If the folder also holds "<name>-full.<ext>" (for example a full-length
+  screenshot), the image links to that instead and the caption says so.
+*/ -}}
+{{- $img := .PageInner.Resources.Get .Destination -}}
+{{- if $img -}}
+  {{- $small := $img.Resize "1360x webp q82" -}}
+  {{- $target := $img -}}
+  {{- $full := .PageInner.Resources.Get (replace .Destination (path.Ext .Destination) (printf "-full%s" (path.Ext .Destination))) -}}
+  {{- with $full }}{{ $target = .Process "webp q85" }}{{ end -}}
+  <figure>
+    <a href="{{ $target.RelPermalink }}">
+      <img src="{{ $small.RelPermalink }}" width="{{ $small.Width }}" height="{{ $small.Height }}" alt="{{ .PlainText }}" loading="lazy">
+    </a>
+    {{- if or .PlainText $full }}
+    <figcaption>
+      {{- .PlainText -}}
+      {{- if $full }}{{ if .PlainText }} &middot; {{ end }}<a href="{{ $target.RelPermalink }}">View the full-length screenshot</a>{{ end -}}
+    </figcaption>
+    {{- end }}
+  </figure>
+{{- else -}}
+  <img src="{{ .Destination | safeURL }}" alt="{{ .PlainText }}">
+{{- end -}}

@@ -1,0 +1,7 @@
+<li>
+  <a href="{{ .RelPermalink }}">
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+    <span class="post-title">{{ .Title }}</span>
+    {{ with .Description }}<span class="post-summary">{{ . }}</span>{{ end }}
+  </a>
+</li>

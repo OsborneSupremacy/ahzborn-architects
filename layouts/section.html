@@ -1,0 +1,19 @@
+{{ define "main" }}
+<main class="page">
+  <nav class="crumbs"><a href="{{ relURL "/" }}">&larr; {{ site.Title }}</a></nav>
+  <header class="intro">
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="bio">{{ . }}</p>{{ end }}
+  </header>
+
+  <ul class="posts">
+    {{ range .Pages.ByDate.Reverse }}
+    {{ partial "post-item.html" . }}
+    {{ end }}
+  </ul>
+
+  <footer class="footer">
+    <p>&copy; {{ now.Year }} {{ site.Params.author }} &middot; <a href="{{ with .OutputFormats.Get "rss" }}{{ .RelPermalink }}{{ end }}">RSS</a></p>
+  </footer>
+</main>
+{{ end }}

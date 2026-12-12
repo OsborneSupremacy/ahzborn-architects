@@ -26,6 +26,20 @@
     </ul>
   </section>
 
+  {{ with site.GetPage "/blog" }}
+  {{ with .Pages.ByDate.Reverse }}
+  <section aria-labelledby="blog">
+    <h2 id="blog">Blog</h2>
+    <ul class="posts">
+      {{ range first 3 . }}
+      {{ partial "post-item.html" . }}
+      {{ end }}
+    </ul>
+    {{ if gt (len .) 3 }}<p class="more"><a href="{{ relURL "blog/" }}">All posts &rarr;</a></p>{{ end }}
+  </section>
+  {{ end }}
+  {{ end }}
+
   <section aria-labelledby="talks">
     <h2 id="talks">Talks</h2>
     <ul class="talks">

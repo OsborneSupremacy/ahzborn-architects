@@ -3,15 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ site.Title }} | {{ site.Params.author }}</title>
-  <meta name="description" content="{{ site.Params.description }}">
+  {{- $description := or .Description site.Params.description }}
+  <title>{{ if .IsHome }}{{ site.Title }} | {{ site.Params.author }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ $description }}">
   <meta name="author" content="{{ site.Params.author }}">
   <link rel="canonical" href="{{ .Permalink }}">
 
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
   <meta property="og:site_name" content="{{ site.Title }}">
-  <meta property="og:title" content="{{ site.Title }}: {{ site.Params.tagline }}">
-  <meta property="og:description" content="{{ site.Params.description }}">
+  <meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}: {{ site.Params.tagline }}{{ else }}{{ .Title }}{{ end }}">
+  <meta property="og:description" content="{{ $description }}">
+  {{- if .IsPage }}
+  <meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+  {{- end }}
   <meta property="og:url" content="{{ .Permalink }}">
   <meta property="og:image" content="{{ absURL "og-image.png" }}">
   <meta property="og:image:width" content="1200">
@@ -19,6 +23,9 @@
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="{{ relURL "favicon.svg" }}" type="image/svg+xml">
+  {{- with site.GetPage "/blog" }}{{ with .OutputFormats.Get "rss" }}
+  <link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }} blog">
+  {{- end }}{{ end }}
   <link rel="apple-touch-icon" href="{{ relURL "apple-touch-icon.png" }}">
   <meta name="theme-color" content="#f7f6f3" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0e1116" media="(prefers-color-scheme: dark)">

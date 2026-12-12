@@ -1,14 +1,15 @@
 # Ahzborn Architects
 
-Source for [ahzborn.com](https://ahzborn.com), a one-page site built with [Hugo](https://gohugo.io) and deployed to GitHub Pages.
+Source for [ahzborn.com](https://ahzborn.com), a site built with [Hugo](https://gohugo.io) and deployed to GitHub Pages.
 
 ## Editing
 
 - Profile links: `data/links.yaml`
 - Talks: `data/talks.yaml`, with thumbnails in `assets/images` (cropped to 16:9 and resized at build time)
 - Certifications: `data/certifications.yaml`, with badges in `assets/images/certifications`
+- Blog posts: one folder per post under `content/blog`, with an `index.md` and its images next to it (images are resized to WebP at build time and link to the full-size original)
 - Title, tagline and description: `hugo.toml`
-- Page layout: `layouts/home.html`; styles: `assets/css/main.css`
+- Page layouts: `layouts/home.html`, `layouts/section.html` (blog index) and `layouts/page.html` (post); styles: `assets/css/main.css`
 
 ## Running locally
 
