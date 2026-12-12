@@ -2,6 +2,8 @@
 title: "Claude Solved a 35-Year Mystery"
 date: 2026-09-22
 description: "Why the arcade version of Sega's Columns I remember had different music from every copy I could find, and how Claude tracked it down to a single switch on the US circuit board."
+image: cover.webp
+imageAlt: "Columns of glowing jewels falling between Greek pillars, surrounded by bongos, congas, tambourines, maracas, drumsticks and music notes"
 ---
 
 In the summer of 1990, Sega's Columns showed up in arcades in North America. I played it at Sega's Time Out, an arcade in Southridge Mall in Greendale, Wisconsin. I distinctly remember the game having upbeat, fast-paced, percussion-driven background music that I really enjoyed. That music was one of the reasons I wanted the game at home.
@@ -60,6 +62,8 @@ Uwabo joined Sega in 1985 and wrote or arranged music for a long list of Master 
 
 I expected Claude either to tell me my memory was wrong or to offer a vague theory about regional versions. Instead, it found Sega's own soundtrack listing and read an emulator's source code to find the exact switch. Then it gave me a 30-second experiment to confirm it myself. I wouldn't have thought to look in either place.
 
-BTW, [here's the music I'm talking about](https://youtu.be/nR8bXVH_9Q8), if you're interested.
+BTW, here's the music I'm talking about, if you're interested:
+
+{{< youtube id="nR8bXVH_9Q8" loading="lazy" title="Columns - 06 - Arabian Jewelry (U.S.A. Version)" >}}
 
 *An expanded version of a post I [originally shared on LinkedIn](https://www.linkedin.com/posts/benosborne_claude-solved-a-35-year-mystery-1990-share-7508231789627371520-Sbdf/).*
