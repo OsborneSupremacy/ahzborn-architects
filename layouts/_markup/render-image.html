@@ -5,7 +5,7 @@
 */ -}}
 {{- $img := .PageInner.Resources.Get .Destination -}}
 {{- if $img -}}
-  {{- $small := $img.Resize "1360x webp q82" -}}
+  {{- $small := $img.Resize (printf "%dx webp q82" (int (math.Min $img.Width 1360))) -}}
   {{- $target := $img -}}
   {{- $full := .PageInner.Resources.Get (replace .Destination (path.Ext .Destination) (printf "-full%s" (path.Ext .Destination))) -}}
   {{- with $full }}{{ $target = .Process "webp q85" }}{{ end -}}

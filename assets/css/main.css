@@ -274,3 +274,11 @@ ul { list-style: none; margin: 0; padding: 0; }
 
 .prose blockquote p { margin: 0 0 0.5em; }
 .prose blockquote p:last-child { margin-bottom: 0; }
+
+.cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 32px;
+  border-radius: var(--radius);
+}

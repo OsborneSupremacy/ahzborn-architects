@@ -9,6 +9,10 @@
         &middot; {{ .ReadingTime }} min read
       </p>
     </header>
+    {{ with .Params.image }}{{ with $.Resources.Get . }}
+    {{ $cover := .Resize (printf "%dx webp q82" (int (math.Min .Width 1360))) }}
+    <img class="cover" src="{{ $cover.RelPermalink }}" width="{{ $cover.Width }}" height="{{ $cover.Height }}" alt="{{ $.Params.imageAlt }}">
+    {{ end }}{{ end }}
     <div class="prose">
       {{ .Content }}
     </div>

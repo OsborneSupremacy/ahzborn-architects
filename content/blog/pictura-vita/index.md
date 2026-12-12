@@ -2,6 +2,8 @@
 title: "My Favorite Hobby Project Should Never Be on the Internet"
 date: 2026-12-12
 description: "The story of Pictura Vita, a personal timeline generator I built, took offline and rebuilt to run only on my own machine."
+image: cover.jpg
+imageAlt: "A person pointing at a glowing timeline of life events: a car, a graduation cap, a briefcase, a plane and a house"
 ---
 
 As a software engineer, I've built a lot of hobby projects over the years. Some of them are live and publicly available. My favorite one only runs on my own machine. This is the story of Pictura Vita, a personal timeline generator.
