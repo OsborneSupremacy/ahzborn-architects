@@ -68,7 +68,7 @@ You record *episodes*: anything with a date, and an end date if it has one. Jobs
 
 That sounds simple, but drawing your life to scale tells a very different story from listing it. You find yourself saying things like:
 
-> "I was at the job for most of my 20s and 30s!"
+> "I was at that job for most of my 20s and 30s!"
 >
 > "There was a lot of upheaval in those 18 months."
 >
