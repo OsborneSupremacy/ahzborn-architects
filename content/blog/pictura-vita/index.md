@@ -76,7 +76,7 @@ A few features I use all the time:
 
 - **Time since and time until.** Click any episode to see exactly how long ago it was. This answers the speeding ticket question that started all of this.
 - **Zoom.** Zoom in on any stretch of years, or on a single episode, to see what else was happening at the time.
-- **Audience filter.** Mark each episode for yourself, for friends or for anyone. Then switch the view between *Everything*, *Friends* and *Public* before you show someone your timeline. This is how you share a view without sharing the database.
+- **Audience filter.** Mark each episode for yourself, for friends or for anyone. Then switch the view between *Everything*, *Friends* and *Public*, and export what's on screen as a static image. That image is what you share: the view, never the database behind it.
 - **Narratives and photos.** Attach a longer write-up (a Markdown file) and pictures to any episode. Old social media posts make good narratives: they finally sit next to everything else that was going on when you wrote them.
 - **Icons and colors** for each category, and a one-click export of everything to a single JSON file.
 
