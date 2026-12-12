@@ -54,7 +54,7 @@ Most importantly, the application is now designed for two things: running only o
 
 ## Built to stay local, built to be portable
 
-I've already explained why it has to run locally. This is a personal database that should never leave your machine. (You can still share a *view* of it.) With Docker Compose, anyone can have the API and frontend running in minutes: clone [the repo](https://github.com/OsborneSupremacy/pictura-vita-scrobipalpa) and run `docker compose up`.
+I've already explained why it has to run locally. This is a personal database that should never leave your machine. (You can still share a *view* of it.) With Docker Compose, anyone can have the API and frontend running in minutes: clone [the repo](https://github.com/OsborneSupremacy/pictura-vita) and run `docker compose up`.
 
 The second goal is portability. I won't maintain this application forever, and better things will come along. So I want your data stored in a clear, readable format that an LLM could easily convert into something else. Each timeline is saved as JSON on your machine. Images and longer pieces of writing (which I call *narratives*) go in folders next to it, and the narratives are plain Markdown.
 
@@ -90,16 +90,16 @@ I looked for an existing tool that does this before I rebuilt it, and I couldn't
 
 ## Try it
 
-You don't have to type in your own life to see what it looks like. [The repo](https://github.com/OsborneSupremacy/pictura-vita-scrobipalpa) includes a sample timeline for a fictional person, Andrew Kessler, complete with narratives. All you need is Git and Docker:
+You don't have to type in your own life to see what it looks like. [The repo](https://github.com/OsborneSupremacy/pictura-vita) includes a sample timeline for a fictional person, Andrew Kessler, complete with narratives. All you need is Git and Docker:
 
 ```bash
-git clone https://github.com/OsborneSupremacy/pictura-vita-scrobipalpa.git
-cd pictura-vita-scrobipalpa
+git clone https://github.com/OsborneSupremacy/pictura-vita.git
+cd pictura-vita
 cp -R src/Pictura.Vita.Data/test/timelines/* data/
 PICTURA_VITA_TIMELINES_DIR=./data docker compose up --build
 ```
 
-Then open http://127.0.0.1:5173. When you're ready to start your own timeline, [the README](https://github.com/OsborneSupremacy/pictura-vita-scrobipalpa#readme) explains how to point the app at a folder outside the repo, which is where your real data belongs.
+Then open http://127.0.0.1:5173. When you're ready to start your own timeline, [the README](https://github.com/OsborneSupremacy/pictura-vita#readme) explains how to point the app at a folder outside the repo, which is where your real data belongs.
 
 ## Why I keep coming back to it
 
