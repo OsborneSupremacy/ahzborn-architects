@@ -64,7 +64,13 @@ The second goal is portability. I won't maintain this application forever, and b
 
 You record *episodes*: anything with a date, and an end date if it has one. Jobs, homes, schools, cars, trips, relationships, illnesses and, yes, speeding tickets. Each episode belongs to one or more categories, and each category gets its own horizontal band across a shared time axis. Everything is drawn to scale, so a job you held for four years is exactly twice as wide as one you held for two.
 
-That sounds simple, but drawing your life to scale tells a very different story from listing it. [Your example here, e.g. a job you remember as brief that turned out to fill a third of your twenties, or several unrelated upheavals that all landed in the same eighteen months.]
+That sounds simple, but drawing your life to scale tells a very different story from listing it. You find yourself saying things like:
+
+> "I was at the job for most of my 20s and 30s!"
+>
+> "There was a lot of upheaval in those 18 months."
+>
+> "That was a good ten year stretch with no speeding tickets."
 
 A few features I use all the time:
 
