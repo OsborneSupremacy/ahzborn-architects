@@ -1,7 +1,13 @@
 <li>
-  <a href="{{ .RelPermalink }}">
-    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
-    <span class="post-title">{{ .Title }}</span>
-    {{ with .Description }}<span class="post-summary">{{ . }}</span>{{ end }}
+  <a href="{{ .RelPermalink }}"{{ if .Params.image }} class="has-thumb"{{ end }}>
+    {{ with .Params.image }}{{ with $.Resources.Get . }}
+    {{ $thumb := .Fill "320x180 Center webp q80" }}
+    <img class="post-thumb" src="{{ $thumb.RelPermalink }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" alt="" loading="lazy">
+    {{ end }}{{ end }}
+    <span class="post-text">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+      <span class="post-title">{{ .Title }}</span>
+      {{ with .Description }}<span class="post-summary">{{ . }}</span>{{ end }}
+    </span>
   </a>
 </li>
