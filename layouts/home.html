@@ -1,8 +1,14 @@
 {{ define "main" }}
 <main class="page">
   <header class="intro">
-    <img class="mark" src="{{ relURL "favicon.svg" }}" alt="" width="56" height="56">
-    <h1>{{ site.Title }}</h1>
+    <h1 class="logo">
+      {{- $light := (resources.Get "images/logo.png").Resize "680x webp q90" }}
+      {{- $dark := (resources.Get "images/logo-dark.png").Resize "680x webp q90" }}
+      <picture>
+        <source srcset="{{ $dark.RelPermalink }}" media="(prefers-color-scheme: dark)">
+        <img src="{{ $light.RelPermalink }}" width="{{ div $light.Width 2 }}" height="{{ div $light.Height 2 }}" alt="{{ site.Title }}">
+      </picture>
+    </h1>
     <p class="tagline">{{ site.Params.tagline }}</p>
     <p class="bio">
       I'm {{ site.Params.author }}, a software architect who builds on AWS. I talk and make

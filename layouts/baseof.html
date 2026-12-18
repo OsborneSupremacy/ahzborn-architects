@@ -24,7 +24,8 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="{{ relURL "favicon.svg" }}" type="image/svg+xml">
+  <link rel="icon" href="{{ relURL "favicon.ico" }}" sizes="48x48">
+  <link rel="icon" href="{{ relURL "favicon.png" }}" type="image/png" sizes="192x192">
   {{- with site.GetPage "/blog" }}{{ with .OutputFormats.Get "rss" }}
   <link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }} blog">
   {{- end }}{{ end }}
